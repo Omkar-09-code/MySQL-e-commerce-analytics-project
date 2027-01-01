@@ -11,6 +11,8 @@ The `shopsmart` database consists of 6 normalized tables connected via primary a
 * **`order_items`**: Line-item transaction details (quantities and unit prices)
 * **`payments`**: Transaction records across payment methods (`UPI`, `Card`, `COD`) and statuses
 
+<img width="1225" height="825" alt="image" src="https://github.com/user-attachments/assets/f9119e2b-5a0b-4be4-ac7c-3b3b4fa49855" />
+
 ## Key Business Questions Answered
 1. **Data Exploration & Filtering:** Customer demographics by city/state, sign-up cohorts, and catalog price tier filtering.
 2. **Aggregations & Revenue KPIs:** Total gross vs. completed revenue, category-level revenue contribution, and payment method volume.
